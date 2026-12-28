@@ -1,0 +1,87 @@
+{
+ "source": {
+  "safetensors": "7c0a4ac72bc969c3dcef2f78ad68e23997580f71423c361c5f7cb50af8c071e1",
+  "config": "2e7da728c699d63ec70df78eb96647f78b66127209450f143bbd6351e3669045",
+  "converted": {
+   "tensors": 81,
+   "taps": [
+    1,
+    11,
+    20,
+    30,
+    40
+   ],
+   "bytes": 1863194048,
+   "sha256": "cdff8e302e8aef1076245ac90fabd86e63a6742ba6668e25c02223222fca1343"
+  }
+ },
+ "imatrix": "61a62c2742d7c75f2626bda071c23ec61144654e5a5020000fd8e9f339714ddd",
+ "base_type": "Q4_K",
+ "cards": {
+  "reference": {
+   "file": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-reference.gguf",
+   "bytes": 538631040,
+   "sha256": "89cb1107ca0f593ff6dbd426664e1dd3ecfeaf430a4325db202effc6db0903c3",
+   "vram_mib": 495.4,
+   "rules": [],
+   "description": "the plain Q4_K layout of the converted draft: the reference every card is compared with (495.4 MiB of tensors)",
+   "types": {
+    "F32": 32,
+    "Q4_K": 49
+   }
+  },
+  "SWIM-L": {
+   "file": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-SWIM-L.gguf",
+   "bytes": 463428480,
+   "sha256": "1d9db581df6a85de7fc96a7cc0f4a21b9e18bd0301909f8116c261c10e967bc6",
+   "vram_mib": 423.7,
+   "rules": [
+    "blk\\..*\\.ffn_(gate|up|down)\\.weight=Q3_K"
+   ],
+   "description": "FFN Q3_K, everything else Q4_K: 423.7 MiB, -14.5 % (parity, 8 + 12 pairs)",
+   "types": {
+    "F32": 32,
+    "Q3_K": 15,
+    "Q4_K": 34
+   }
+  },
+  "SWIM-S": {
+   "file": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-SWIM-S.gguf",
+   "bytes": 336862336,
+   "sha256": "1fba90c278ef1975c02855784f090b7a3c191139f3acc985bef81cad2fac7bd1",
+   "vram_mib": 303.0,
+   "rules": [
+    "blk\\..*\\.attn_(q|k|v|output)\\.weight=Q3_K",
+    "fc\\.weight=Q3_K",
+    "blk\\..*\\.(attn|ffn)_conv_proj\\.weight=Q3_K",
+    "blk\\..*\\.ffn_(gate|up|down)\\.weight=IQ2_XXS"
+   ],
+   "description": "attention / fc / conv Q3_K, FFN IQ2_XXS with the importance matrix, selectors Q4_K: 303.0 MiB, -38.8 % (parity with the reference on 12 pairs, agents +5.8 %, lossless near-ties; -4.6 % vs the FFN-Q3_K base)",
+   "types": {
+    "F32": 32,
+    "IQ2_XXS": 15,
+    "Q3_K": 31,
+    "Q4_K": 3
+   }
+  },
+  "candidate-IQ2_XS": {
+   "file": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-candidate-IQ2_XS.gguf",
+   "bytes": 354557056,
+   "sha256": "bc6f113ff568473302bb7659e39f6e1b416655c9b53d77ea6640fa911e859acd",
+   "vram_mib": 319.8,
+   "rules": [
+    "blk\\..*\\.attn_(q|k|v|output)\\.weight=Q3_K",
+    "fc\\.weight=Q3_K",
+    "blk\\..*\\.(attn|ffn)_conv_proj\\.weight=Q3_K",
+    "blk\\..*\\.ffn_(gate|up|down)\\.weight=IQ2_XS"
+   ],
+   "description": "same with FFN IQ2_XS: 319.8 MiB, -35.4 % (measured on 12 pairs: +3.4 % vs reference, -0.7 % vs base; not recommended)",
+   "types": {
+    "F32": 32,
+    "IQ2_XS": 15,
+    "Q3_K": 31,
+    "Q4_K": 3
+   }
+  }
+ }
+}

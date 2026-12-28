@@ -1,0 +1,182 @@
+{
+ "repo": "ARRANCORE/DFlash2-NemoChonk-Nano-95B-A7B-SWIM",
+ "owner": "ARRANCORE",
+ "stem": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-",
+ "stage_dir": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage-pub\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM",
+ "base_model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+ "base_model_relation": "adapter",
+ "license": "other",
+ "license_name": "mistral-5-ecosystem-open-weight-license",
+ "github": "https://github.com/vmfu/DFlash2-NemoChonk-Nano-95B-A7B-SWIM",
+ "cards": [
+  {
+   "file": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-reference.gguf",
+   "local": "G:\\LLM\\ARRANCORE\\_nemochonk\\cards\\NCH-TF-Q4_K.gguf",
+   "sha256": "89cb1107ca0f593ff6dbd426664e1dd3ecfeaf430a4325db202effc6db0903c3",
+   "size": 538631040,
+   "message": "Reference layout: the TensorFold DFlash2 draft converted to GGUF and quantized Q4_K"
+  },
+  {
+   "file": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-L.gguf",
+   "local": "G:\\LLM\\ARRANCORE\\_nemochonk\\cards\\NCH-TF-L1B.gguf",
+   "sha256": "1d9db581df6a85de7fc96a7cc0f4a21b9e18bd0301909f8116c261c10e967bc6",
+   "size": 463428480,
+   "message": "SWIM-L: FFN Q3_K, -14.5 % drafter VRAM at parity"
+  },
+  {
+   "file": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-S.gguf",
+   "local": "G:/LLM/ARRANCORE/_nemochonk/cards/NCH-TF-COMBO3-pub.gguf",
+   "sha256": "1fba90c278ef1975c02855784f090b7a3c191139f3acc985bef81cad2fac7bd1",
+   "size": 336862336,
+   "message": "SWIM-S: swim-s: ffn=iq2_xxs@imx-onpolicy-u, attn=q3_k, fc=q3_k, conv=q3_k, sel=q4_k, head=q4_k"
+  },
+  {
+   "file": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-candidate-IQ2_XS.gguf",
+   "local": "G:/LLM/ARRANCORE/_nemochonk/cards/NCH-TF-COMBO4-pub.gguf",
+   "sha256": "bc6f113ff568473302bb7659e39f6e1b416655c9b53d77ea6640fa911e859acd",
+   "size": 354557056,
+   "message": "Measured candidate (not recommended): FFN IQ2_XS with the importance matrix, attention / fc / conv Q3_K, selectors Q4_K"
+  }
+ ],
+ "files": [
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\CHANGELOG.md",
+   "dst": "CHANGELOG.md",
+   "message": "Add CHANGELOG.md"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM-L.gguf",
+   "dst": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-L.gguf",
+   "message": "Add DFlash2-NemoChonk-Nano-95B-A7B-SWIM-L.gguf"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM-S.gguf",
+   "dst": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-S.gguf",
+   "message": "Add DFlash2-NemoChonk-Nano-95B-A7B-SWIM-S.gguf"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM-candidate-IQ2_XS.gguf",
+   "dst": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-candidate-IQ2_XS.gguf",
+   "message": "Add DFlash2-NemoChonk-Nano-95B-A7B-SWIM-candidate-IQ2_XS.gguf"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM-reference.gguf",
+   "dst": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-reference.gguf",
+   "message": "Add DFlash2-NemoChonk-Nano-95B-A7B-SWIM-reference.gguf"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\LICENSE.md",
+   "dst": "LICENSE.md",
+   "message": "Add LICENSE.md"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\NOTICE.txt",
+   "dst": "NOTICE.txt",
+   "message": "Add NOTICE.txt"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\README.md",
+   "dst": "README.md",
+   "message": "Add README.md"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\tensor-allocation.md",
+   "dst": "tensor-allocation.md",
+   "message": "Add tensor-allocation.md"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\lowvram\\build_cards.py",
+   "dst": "lowvram/build_cards.py",
+   "message": "Add lowvram/build_cards.py"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\engine\\nemochonk-layer-inputs.patch",
+   "dst": "engine/nemochonk-layer-inputs.patch",
+   "message": "Add engine/nemochonk-layer-inputs.patch"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\engine\\PR.md",
+   "dst": "engine/PR.md",
+   "message": "Add engine/PR.md"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\card\\measurements.json",
+   "dst": "card/measurements.json",
+   "message": "Add card/measurements.json"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\tensor-allocation.md",
+   "dst": "tensor-allocation.md",
+   "message": "Add tensor-allocation.md"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\diagrams\\vram.svg",
+   "dst": "diagrams/vram.svg",
+   "message": "Add diagrams/vram.svg"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\diagrams\\tap.svg",
+   "dst": "diagrams/tap.svg",
+   "message": "Add diagrams/tap.svg"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\engine\\README.md",
+   "dst": "engine/README.md",
+   "message": "Add engine/README.md"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\engine\\PR.md",
+   "dst": "engine/PR.md",
+   "message": "Add engine/PR.md"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\engine\\llama-b13724-nemochonk-tap-imatrix-win-cuda135-x64.zip",
+   "dst": "engine/llama-b13724-nemochonk-tap-imatrix-win-cuda135-x64.zip",
+   "message": "Add engine/llama-b13724-nemochonk-tap-imatrix-win-cuda135-x64.zip"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\engine\\llama-b13724-nemochonk-tap-imatrix-win-cuda135-x64.zip.sha256",
+   "dst": "engine/llama-b13724-nemochonk-tap-imatrix-win-cuda135-x64.zip.sha256",
+   "message": "Add engine/llama-b13724-nemochonk-tap-imatrix-win-cuda135-x64.zip.sha256"
+  },
+  {
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\lowvram\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM-imatrix-ffn-onpolicy.dat",
+   "dst": "lowvram/DFlash2-NemoChonk-Nano-95B-A7B-SWIM-imatrix-ffn-onpolicy.dat",
+   "message": "Add lowvram/DFlash2-NemoChonk-Nano-95B-A7B-SWIM-imatrix-ffn-onpolicy.dat"
+  }
+ ],
+ "needles": [
+  "Quick start",
+  "Pick a card",
+  "Why it works",
+  "What we measured",
+  "Methodology",
+  "Files and SHA-256",
+  "License",
+  "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "importance matrix",
+  "diagrams/vram.svg",
+  "diagrams/tap.svg",
+  "github.com/vmfu/DFlash2-NemoChonk-Nano-95B-A7B-SWIM",
+  "pull/36099",
+  "vmfu/llama.cpp",
+  "nemochonk-layer-inputs",
+  "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-reference.gguf",
+  "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-L.gguf",
+  "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-S.gguf",
+  "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-candidate-IQ2_XS.gguf",
+  "89cb1107ca0f593f",
+  "1d9db581df6a85de",
+  "1fba90c278ef1975",
+  "bc6f113ff5684733"
+ ],
+ "tags": [
+  "speculative-decoding",
+  "dflash2",
+  "drafter",
+  "nemochonk",
+  "mistral",
+  "swim",
+  "gguf"
+ ]
+}

@@ -1,0 +1,7 @@
+DFlash2-NemoChonk-Nano-95B-A7B-SWIM
+
+Derivative work. Attribution notice: 2026 - Mistral.
+Target model: mistralai/NemoChonk-Nano-95B-A7B-Preview (Mistral 5 Ecosystem Open Weight License).
+Draft model: TensorFold/NemoChonk-Nano-95B-A7B-DFlash2 (DFlash2DraftModel, Mistral 5 Ecosystem Open Weight License), trained on outputs of the target.
+This repository: GGUF conversion of the draft, tensor-wise quantization layouts (SWIM), the importance matrix,
+the nemochonk layer-input tap for llama.cpp, measurements and text — ARRANCORE. No training, no new weights.

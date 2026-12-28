@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="302" viewBox="0 0 760 302" role="img">
+<title>Drafter VRAM by card</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="36" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#111827">Drafter VRAM by card (MiB of tensors)</text>
+<text x="24" y="74" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#111827">reference layout, Q4_K</text>
+<rect x="220" y="58" width="520" height="22" rx="4" fill="#8a8f98"/>
+<text x="746" y="74" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#6b7280">495.4 MiB  (100 %)</text>
+<text x="24" y="132" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#111827">SWIM-L: FFN Q3_K</text>
+<rect x="220" y="116" width="444" height="22" rx="4" fill="#3b82f6"/>
+<text x="670" y="132" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#6b7280">423.7 MiB  (-14.5 %)</text>
+<text x="24" y="190" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#111827">candidate: FFN IQ2_XS + Q3_K groups</text>
+<rect x="220" y="174" width="335" height="22" rx="4" fill="#c084fc"/>
+<text x="561" y="190" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#6b7280">319.8 MiB  (-35.4 %)</text>
+<text x="24" y="248" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#111827">SWIM-S: FFN IQ2_XXS + Q3_K groups</text>
+<rect x="220" y="232" width="318" height="22" rx="4" fill="#16a34a"/>
+<text x="544" y="248" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#6b7280">303.0 MiB  (-38.8 %)</text>
+</svg>
