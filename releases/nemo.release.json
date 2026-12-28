@@ -45,26 +45,6 @@
    "message": "Add CHANGELOG.md"
   },
   {
-   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM-L.gguf",
-   "dst": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-L.gguf",
-   "message": "Add DFlash2-NemoChonk-Nano-95B-A7B-SWIM-L.gguf"
-  },
-  {
-   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM-S.gguf",
-   "dst": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-S.gguf",
-   "message": "Add DFlash2-NemoChonk-Nano-95B-A7B-SWIM-S.gguf"
-  },
-  {
-   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM-candidate-IQ2_XS.gguf",
-   "dst": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-candidate-IQ2_XS.gguf",
-   "message": "Add DFlash2-NemoChonk-Nano-95B-A7B-SWIM-candidate-IQ2_XS.gguf"
-  },
-  {
-   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM-reference.gguf",
-   "dst": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-reference.gguf",
-   "message": "Add DFlash2-NemoChonk-Nano-95B-A7B-SWIM-reference.gguf"
-  },
-  {
    "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\LICENSE.md",
    "dst": "LICENSE.md",
    "message": "Add LICENSE.md"
@@ -105,11 +85,6 @@
    "message": "Add card/measurements.json"
   },
   {
-   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\tensor-allocation.md",
-   "dst": "tensor-allocation.md",
-   "message": "Add tensor-allocation.md"
-  },
-  {
    "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\diagrams\\vram.svg",
    "dst": "diagrams/vram.svg",
    "message": "Add diagrams/vram.svg"
@@ -125,9 +100,9 @@
    "message": "Add engine/README.md"
   },
   {
-   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\engine\\PR.md",
-   "dst": "engine/PR.md",
-   "message": "Add engine/PR.md"
+   "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\lowvram\\build.json",
+   "dst": "lowvram/build.json",
+   "message": "Add lowvram/build.json"
   },
   {
    "src": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM\\engine\\llama-b13724-nemochonk-tap-imatrix-win-cuda135-x64.zip",

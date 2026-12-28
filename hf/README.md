@@ -11,6 +11,8 @@ tags: [speculative-decoding, dflash2, drafter, nemochonk, mistral, swim, gguf]
 
 # DFlash2-NemoChonk-Nano-95B-A7B-SWIM — −38.8 % drafter VRAM at parity
 
+[![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FARRANCORE%2FDFlash2%2FNemoChonk%2FNano%2F95B%2FA7B%2FSWIM&query=%24.downloads&label=downloads&color=yellow)](https://huggingface.co/ARRANCORE/DFlash2-NemoChonk-Nano-95B-A7B-SWIM)
+
 A tensor-wise requantization of the [TensorFold DFlash2 drafter](https://huggingface.co/TensorFold/NemoChonk-Nano-95B-A7B-DFlash2) (921.7M params, BF16, block 16) and the first GGUF of it. No training, no new weights: every card is the official body with a per-group allocation (SWIM: Surgical Weight-wise Imatrix Mixed-precision). **Every MiB you do not spend on the drafter is MoE cache or context.**
 
 **192 MiB of drafter VRAM returned at strict parity** with the plain Q4_K layout (11 pairs, greedy, n_max 15): Δτ −1.1 % (5+/6−) to the reference, −4.6 % (5+/6−) to the FFN-Q3_K base; agent trajectories r1 +5.8 %; lossless near-ties only. That is ≈ 20k f16 context tokens on this target, or the same amount of expert cache on a cpu-moe lane.
@@ -21,7 +23,7 @@ A tensor-wise requantization of the [TensorFold DFlash2 drafter](https://hugging
 
 The draft reads the target's per-layer residual readout. llama.cpp ≥ b13724 knows `nemochonk` but does not record it yet — the fix is two lines ([PR #36099](https://github.com/ggml-org/llama.cpp/pull/36099), branch `nemochonk-layer-inputs` of [vmfu/llama.cpp](https://github.com/vmfu/llama.cpp)). Three ways to get an engine:
 
-1. **Ready-made binary** (Windows x64, CUDA 13.5, built from b13724 + the tap + an optional draft-imatrix collector): `engine/llama-b13724-nemochonk-tap-imatrix-win-cuda135-x64.zip` (sha256 `65078293e8c84f07`) — the exact build every number on this page was measured with. Unzip and run `llama-server.exe` from that folder.
+1. **Ready-made binary** (Windows x64, CUDA 13.5, built from b13724 + the tap + an optional draft-imatrix collector): `engine/llama-b13724-nemochonk-tap-imatrix-win-cuda135-x64.zip` here on the Hub or as a [GitHub release asset](https://github.com/vmfu/DFlash2-NemoChonk-Nano-95B-A7B-SWIM/releases/tag/v1.0.0) (sha256 `65078293e8c84f07`) — the exact build every number on this page was measured with. Unzip and run `llama-server.exe` from that folder.
 2. **Patch and build yourself**: `git apply engine/nemochonk-layer-inputs.patch` on llama.cpp master (the file is unchanged since b13724), build as usual.
 3. **By hand**: in `src/models/nemochonk.cpp`, `build_trunk()`, right after `ggml_build_forward_expand(gf, cur);` at the top of the layer loop add `res->t_layer_inp[il] = cur;`, and replace the final `return read(model.hc_head_read, model.output_norm, -1);` with `auto * out = read(model.hc_head_read, model.output_norm, -1); res->t_layer_inp[n_layer] = out; return out;`. See `engine/README.md`.
 
