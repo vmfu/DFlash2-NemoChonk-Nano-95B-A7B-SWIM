@@ -11,7 +11,7 @@ tags: [speculative-decoding, dflash2, drafter, nemochonk, mistral, swim, gguf]
 
 # DFlash2-NemoChonk-Nano-95B-A7B-SWIM — −38.8 % drafter VRAM at parity
 
-[![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FARRANCORE%2FDFlash2%2FNemoChonk%2FNano%2F95B%2FA7B%2FSWIM&query=%24.downloads&label=downloads&color=yellow)](https://huggingface.co/ARRANCORE/DFlash2-NemoChonk-Nano-95B-A7B-SWIM)
+[![Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FARRANCORE%2FDFlash2-NemoChonk-Nano-95B-A7B-SWIM&query=%24.downloads&label=downloads&color=yellow)](https://huggingface.co/ARRANCORE/DFlash2-NemoChonk-Nano-95B-A7B-SWIM)
 
 A tensor-wise requantization of the [TensorFold DFlash2 drafter](https://huggingface.co/TensorFold/NemoChonk-Nano-95B-A7B-DFlash2) (921.7M params, BF16, block 16) and the first GGUF of it. No training, no new weights: every card is the official body with a per-group allocation (SWIM: Surgical Weight-wise Imatrix Mixed-precision). **Every MiB you do not spend on the drafter is MoE cache or context.**
 
