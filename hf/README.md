@@ -3,7 +3,7 @@ license: other
 license_name: mistral-5-ecosystem-open-weight-license
 license_link: LICENSE.md
 base_model: mistralai/NemoChonk-Nano-95B-A7B-Preview
-base_model_relation: adapter
+base_model_relation: drafter
 pipeline_tag: text-generation
 library_name: gguf
 tags: [speculative-decoding, dflash2, drafter, nemochonk, mistral, swim, gguf]

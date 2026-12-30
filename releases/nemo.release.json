@@ -4,7 +4,7 @@
  "stem": "DFlash2-NemoChonk-Nano-95B-A7B-SWIM-",
  "stage_dir": "G:\\LLM\\ARRANCORE\\_nemochonk\\stage-pub\\DFlash2-NemoChonk-Nano-95B-A7B-SWIM",
  "base_model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
- "base_model_relation": "adapter",
+ "base_model_relation": "drafter",
  "license": "other",
  "license_name": "mistral-5-ecosystem-open-weight-license",
  "github": "https://github.com/vmfu/DFlash2-NemoChonk-Nano-95B-A7B-SWIM",
